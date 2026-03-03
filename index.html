@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GenerateMyQR</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="poppins-regular">
+    <h1 class="poppins-semibold">GenerateMyQR</h1>
+    <h2>Type below to generate a QR code</h2>
+    <div id="qr-container">
+      <input type="text" id="text-input" placeholder="Enter your text here" />
+      <canvas id="canvas" width="250" height="250"></canvas>
+      <button id="download-png">Download PNG</button>
+      <button id="download-svg">Download SVG</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
